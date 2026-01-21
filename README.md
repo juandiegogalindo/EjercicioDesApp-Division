@@ -1,4 +1,4 @@
-# ➗ EjercicioDesApp - División
+# EjercicioDesApp - División
 
 ## 1. Nombre del Proyecto
 
