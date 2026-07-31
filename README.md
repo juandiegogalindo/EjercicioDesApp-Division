@@ -63,7 +63,7 @@ Este ejercicio fortalece los fundamentos de lógica, manejo de eventos, comunica
 ## 5. 👤 Autor
  
 **Juan Diego Galindo**
-Estudiante de Ingeniería de Sistemas
+Estudiante de Ingeniería de Sistemas - Quinto Semestre
  
 - GitHub: [Juan Diego Galindo ](https://github.com/juandiegogalindo)
 - LinkedIn: [Juan Diego Galindo Montenegro](https://linkedin.com/in/jdgalindo6)
